@@ -1,0 +1,651 @@
+{
+  "mode_title": "Debate",
+  "description": "ถกเถียง ใครพูดได้น่าเชื่อกว่ากัน",
+  "cards": [
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"แมวดีกว่าหมา\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งขวามือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนจั่ว",
+      "TargetType": "Mechanic",
+      "id": "DB001",
+      "actor_role": "drawer",
+      "target_role": "drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"การอยู่คนเดียวดีกว่ามีแฟน\" — มึงอยู่ฝ่ายเห็นด้วย คนจั่วอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนนั่งขวามือคนจั่ว",
+      "TargetType": "Mechanic",
+      "id": "DB002",
+      "actor_role": "drawer",
+      "target_role": "positional",
+      "target_lock": true,
+      "card_type": "penalty",
+      "target_position": "right",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"เงินซื้อความสุขได้\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งขวามือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนนั่งซ้ายมือคนจั่ว",
+      "TargetType": "Mechanic",
+      "id": "DB003",
+      "actor_role": "drawer",
+      "target_role": "positional",
+      "target_lock": true,
+      "card_type": "penalty",
+      "target_position": "left",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"โซเชียลมีเดียทำให้ชีวิตดีขึ้น\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งซ้ายมือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนจั่ว",
+      "TargetType": "Condition",
+      "id": "DB004",
+      "actor_role": "drawer",
+      "target_role": "drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"ทำงานที่บ้านดีกว่าเข้าออฟฟิศ\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งขวามือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนนั่งขวามือคนจั่ว",
+      "TargetType": "Mechanic",
+      "id": "DB005",
+      "actor_role": "drawer",
+      "target_role": "positional",
+      "target_lock": true,
+      "card_type": "penalty",
+      "target_position": "right",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"คนเราเปลี่ยนนิสัยไม่ได้จริง ๆ\" — มึงอยู่ฝ่ายเห็นด้วย คนจั่วอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Select",
+      "id": "DB006",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"กรุงเทพฯ น่าอยู่กว่าต่างจังหวัด\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งขวามือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนนั่งซ้ายมือคนจั่ว",
+      "TargetType": "Mechanic",
+      "id": "DB007",
+      "actor_role": "drawer",
+      "target_role": "positional",
+      "target_lock": true,
+      "card_type": "penalty",
+      "target_position": "left",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"ความฝันสำคัญกว่าความมั่นคง\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งซ้ายมือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนจั่ว",
+      "TargetType": "Condition",
+      "id": "DB008",
+      "actor_role": "drawer",
+      "target_role": "drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"เพื่อนสำคัญกว่าแฟน\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งขวามือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนนั่งขวามือคนจั่ว",
+      "TargetType": "Mechanic",
+      "id": "DB009",
+      "actor_role": "drawer",
+      "target_role": "positional",
+      "target_lock": true,
+      "card_type": "penalty",
+      "target_position": "right",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"การไม่แต่งงานเป็นทางเลือกที่ฉลาด\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งซ้ายมือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนจั่ว",
+      "TargetType": "Condition",
+      "id": "DB010",
+      "actor_role": "drawer",
+      "target_role": "drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"คนรุ่นใหม่ขยันกว่าคนรุ่นก่อน\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งขวามือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนนั่งซ้ายมือคนจั่ว",
+      "TargetType": "Mechanic",
+      "id": "DB011",
+      "actor_role": "drawer",
+      "target_role": "positional",
+      "target_lock": true,
+      "card_type": "penalty",
+      "target_position": "left",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"การพูดความจริงทุกเรื่องทำให้ความสัมพันธ์แย่ลง\" — มึงอยู่ฝ่ายเห็นด้วย คนจั่วอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Select",
+      "id": "DB012",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"AI จะแย่งงานคนส่วนใหญ่ในอีก 20 ปี\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งขวามือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนนั่งขวามือคนจั่ว",
+      "TargetType": "Mechanic",
+      "id": "DB013",
+      "actor_role": "drawer",
+      "target_role": "positional",
+      "target_lock": true,
+      "card_type": "penalty",
+      "target_position": "right",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"ชีวิตในเมืองดีกว่าในชนบท\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งซ้ายมือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนจั่ว",
+      "TargetType": "Condition",
+      "id": "DB014",
+      "actor_role": "drawer",
+      "target_role": "drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"คุยกันตอนดึกทำให้คนเปิดใจมากกว่าตอนกลางวัน\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งขวามือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนนั่งซ้ายมือคนจั่ว",
+      "TargetType": "Mechanic",
+      "id": "DB015",
+      "actor_role": "drawer",
+      "target_role": "positional",
+      "target_lock": true,
+      "card_type": "penalty",
+      "target_position": "left",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"มื้อเช้าสำคัญกว่ามื้ออื่น\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งซ้ายมือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนจั่ว",
+      "TargetType": "Condition",
+      "id": "DB016",
+      "actor_role": "drawer",
+      "target_role": "drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"รักแรกพบมีอยู่จริง\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งขวามือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนนั่งขวามือคนจั่ว",
+      "TargetType": "Mechanic",
+      "id": "DB017",
+      "actor_role": "drawer",
+      "target_role": "positional",
+      "target_lock": true,
+      "card_type": "penalty",
+      "target_position": "right",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"การให้อภัยคือความอ่อนแอ\" — มึงอยู่ฝ่ายเห็นด้วย คนจั่วอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Select",
+      "id": "DB018",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"นักเรียนควรได้แต่งตัวไปโรงเรียนตามใจ\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งขวามือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนนั่งซ้ายมือคนจั่ว",
+      "TargetType": "Mechanic",
+      "id": "DB019",
+      "actor_role": "drawer",
+      "target_role": "positional",
+      "target_lock": true,
+      "card_type": "penalty",
+      "target_position": "left",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"เด็กสมัยนี้โชคดีกว่าเด็กสมัยก่อน\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งซ้ายมือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนจั่ว",
+      "TargetType": "Condition",
+      "id": "DB020",
+      "actor_role": "drawer",
+      "target_role": "drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"ศิลปะสำคัญกว่าวิทยาศาสตร์\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งขวามือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนนั่งขวามือคนจั่ว",
+      "TargetType": "Mechanic",
+      "id": "DB021",
+      "actor_role": "drawer",
+      "target_role": "positional",
+      "target_lock": true,
+      "card_type": "penalty",
+      "target_position": "right",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"ความสำเร็จขึ้นอยู่กับโชคมากกว่าความพยายาม\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งซ้ายมือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนจั่ว",
+      "TargetType": "Condition",
+      "id": "DB022",
+      "actor_role": "drawer",
+      "target_role": "drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"คนชอบอยู่เงียบ ๆ มีความสุขกว่าคนชอบเข้าสังคม\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งขวามือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนนั่งซ้ายมือคนจั่ว",
+      "TargetType": "Mechanic",
+      "id": "DB023",
+      "actor_role": "drawer",
+      "target_role": "positional",
+      "target_lock": true,
+      "card_type": "penalty",
+      "target_position": "left",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"โลกในรุ่นเราดีขึ้นกว่ารุ่นพ่อแม่\" — มึงอยู่ฝ่ายเห็นด้วย คนจั่วอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Select",
+      "id": "DB024",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"การบ้านทำให้เด็กฉลาดขึ้นจริง ๆ\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งขวามือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนนั่งขวามือคนจั่ว",
+      "TargetType": "Mechanic",
+      "id": "DB025",
+      "actor_role": "drawer",
+      "target_role": "positional",
+      "target_lock": true,
+      "card_type": "penalty",
+      "target_position": "right",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"ผู้นำที่ดีเกิดมาเป็น ฝึกเอาไม่ได้\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งซ้ายมือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนจั่ว",
+      "TargetType": "Mechanic",
+      "id": "DB026",
+      "actor_role": "drawer",
+      "target_role": "drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"คนเป็นแฟนกันมีความลับต่อกันได้\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งขวามือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนนั่งซ้ายมือคนจั่ว",
+      "TargetType": "Mechanic",
+      "id": "DB027",
+      "actor_role": "drawer",
+      "target_role": "positional",
+      "target_lock": true,
+      "card_type": "penalty",
+      "target_position": "left",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"สัตว์เลี้ยงช่วยให้ชีวิตดีขึ้น\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งซ้ายมือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนจั่ว",
+      "TargetType": "Condition",
+      "id": "DB028",
+      "actor_role": "drawer",
+      "target_role": "drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"คนที่ออกไปเจอคนบ่อย ๆ ประสบความสำเร็จมากกว่า\" — มึงอยู่ฝ่ายเห็นด้วย คนนั่งขวามือมึงอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนนั่งขวามือคนจั่ว",
+      "TargetType": "Mechanic",
+      "id": "DB029",
+      "actor_role": "drawer",
+      "target_role": "positional",
+      "target_lock": true,
+      "card_type": "penalty",
+      "target_position": "right",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 2",
+      "timer": 30
+    },
+    {
+      "Category": "Debate",
+      "Content": "ดีเบตหัวข้อ \"ช่วงอายุ 20 ต้น ๆ สำคัญที่สุดในชีวิต\" — มึงอยู่ฝ่ายเห็นด้วย คนจั่วอยู่ฝ่ายไม่เห็นด้วย พูดคนละ 30 วินาที แล้ววงโหวตว่าใครพูดดีกว่า คนแพ้รับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Select",
+      "id": "DB030",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "penalty": {
+        "outcomes": [
+          {
+            "who": "loser",
+            "level": 3
+          }
+        ]
+      },
+      "Penalty": "คนแพ้ รับโทษระดับ 3",
+      "timer": 30
+    }
+  ]
+}

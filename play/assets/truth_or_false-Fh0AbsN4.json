@@ -1,0 +1,736 @@
+{
+  "mode_title": "Truth or False",
+  "description": "จริงหรือมั่ว? คุณรู้แค่ไหน",
+  "cards": [
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่เคยแอบอ่านแชทในมือถือคนอื่นตอนเขาเผลอ\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF001",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่มีแอปหาคู่ในมือถือตอนนี้\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF002",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่ได้ส่องโซเชียลของแฟนเก่าเลยในสัปดาห์นี้\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF003",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันยังจำชื่อคนแรกที่ฉันแอบชอบได้\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF004",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่ได้คิดถึงแฟนเก่าเลยในสัปดาห์นี้\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF005",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่เคยแชทกับใครแบบที่ไม่อยากให้แฟนเห็น\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF006",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 2"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันโสดเพราะเลือกเอง ไม่ใช่เพราะไม่มีใครชอบ\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF007",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่เคยโกหกอายุตัวเอง\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF008",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่ได้แอบชอบใครในวงนี้เลย\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF009",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่เคยแกล้งทำเป็นไม่สนใจคนที่ชอบ\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF010",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่เคยแอบมองใครในวงนี้แล้วเขิน\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF011",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 2"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่เคยบอกรักใครทั้งที่ยังไม่แน่ใจ\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF012",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่เคยแคปหน้าจอแชทคนอื่นแล้วส่งต่อ\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF013",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่เคยแอบดูมือถือแฟน\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF014",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 2"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันยังคิดถึงแฟนเก่าอยู่บ้าง\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF015",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่เคยลบแชทเพื่อไม่ให้ใครเห็น\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF016",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 2
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 2"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่เคยคิดว่าตัวเองดูดีกว่าแฟนเก่า\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF017",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันเคยแอบดีใจตอนเห็นแฟนเก่าชีวิตไม่ดี\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF018",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันคิดว่าบางครั้งตัวเองเป็นคนน่าเบื่อ\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF019",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่เคยส่งข้อความผิดคนจนต้องอาย\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF020",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่เคยโดนคนที่คุยด้วยหายเงียบไปเฉย ๆ\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF021",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่เคยอยากกลับไปคบแฟนเก่าคนไหนเลย\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF022",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันเป็นฝ่ายรักมากกว่าในทุกความสัมพันธ์ที่ผ่านมา\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF023",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่เคยแอบกลับบ้านดึกโดยที่ที่บ้านไม่รู้\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF024",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่เคยบอกว่า \"ไม่ได้คิดอะไร\" ทั้งที่จริง ๆ คิดมาก\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF025",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่เคยแอบส่องว่าแฟนเก่ามีแฟนใหม่หรือยัง\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF026",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่เคยร้องไห้คนเดียวเพราะเรื่องความรัก\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF027",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่เคยบอกว่าโอเคทั้งที่จริง ๆ ไม่โอเคเลย\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF028",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่เคยเลือกอยู่บ้านดูซีรีส์แทนออกไปเจอเพื่อน\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF029",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "fallback_chain": [
+        "positional_left",
+        "drawer"
+      ],
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    },
+    {
+      "Category": "Truth or False",
+      "Content": "อ่านประโยคนี้ออกเสียง แล้วบอกว่า \"จริง\" หรือ \"เท็จ\": \"ฉันไม่เคยอยากได้คำชมจากคนที่ไม่ดีกับฉัน\" — วงโหวตว่าเชื่อไหม ถ้าคนส่วนใหญ่ไม่เชื่อ มึงรับโทษ",
+      "Target": "คนจั่วเลือกเอง",
+      "TargetType": "Mechanic",
+      "id": "TF030",
+      "actor_role": "drawer",
+      "target_role": "select_by_drawer",
+      "target_lock": true,
+      "card_type": "penalty",
+      "penalty": {
+        "outcomes": [
+          {
+            "when": "ถ้าคนส่วนใหญ่ไม่เชื่อ",
+            "who": "target",
+            "level": 1
+          }
+        ]
+      },
+      "Penalty": "ถ้าคนส่วนใหญ่ไม่เชื่อ: รับโทษระดับ 1"
+    }
+  ]
+}

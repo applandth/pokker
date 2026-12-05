@@ -31,3 +31,4 @@ code { background: var(--c-surface3); padding: 2px 6px; border-radius: var(--r-s
 footer { text-align: center; color: var(--c-text-dim); font-size: var(--font-size-sm); padding: var(--sp-6) 0 calc(var(--sp-6) + 72px); } 
 nav.top { display: flex; justify-content: space-between; align-items: center; padding: var(--sp-3) 0; gap: var(--sp-2); flex-wrap: wrap; }
 nav.top a { text-decoration: none; font-weight: 700; min-height: 44px; display: inline-flex; align-items: center; }
+ul.note { padding-left: calc(var(--sp-4) + 1.2em); margin: 0; }

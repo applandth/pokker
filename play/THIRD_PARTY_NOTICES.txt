@@ -250,3 +250,10 @@ NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
 LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+-----------------------------------------------------------------------------------------------------------------------
+
+Theme fonts (Google Fonts) — Kanit, Prompt, Itim, Mali, Bai Jamjuree, Chakra Petch, Mitr, Anuphan, Space Grotesk,
+Noto Sans Thai, Noto Serif Thai, Sarabun, IBM Plex Sans Thai
+Each font is copyright its authors (see https://fonts.google.com) and licensed under the SIL Open Font License,
+Version 1.1: https://openfontlicense.org — the fonts are bundled unmodified (Thai, Latin and Vietnamese subsets).

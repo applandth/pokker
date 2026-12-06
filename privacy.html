@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>นโยบายความเป็นส่วนตัว · Pokker</title>
+  <meta name="description" content="นโยบายความเป็นส่วนตัวของเกม Pokker: ข้อมูลอยู่ในเครื่องของคุณ ไม่มีบัญชี ไม่มีโฆษณา ไม่มีการติดตาม" />
+  <link rel="canonical" href="https://applandth.github.io/pokker/privacy.html" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="site.css" />
+  <style>
+    .policy { max-width: 780px; margin: 0 auto; }
+    .policy h1 { font-family: var(--font-display); font-size: clamp(1.8rem, 6vw, 2.4rem); margin: var(--sp-4) 0 0; }
+    .policy h2 { font-family: var(--font-display); font-size: var(--font-size-xl); margin: var(--sp-6) 0 var(--sp-2); }
+    .policy .date { color: var(--c-text-muted); margin-top: 0; }
+    .policy ul { padding-left: 1.3em; }
+    .policy li { margin: var(--sp-1) 0; }
+    .tbl { overflow-x: auto; }
+    .policy table { width: 100%; border-collapse: collapse; background: var(--c-surface); border-radius: var(--r-md); overflow: hidden; }
+    .policy th, .policy td { text-align: left; vertical-align: top; padding: var(--sp-2) var(--sp-3); border-bottom: 1px solid var(--c-line); }
+    .policy th { background: var(--c-surface2); }
+    .policy hr { border: 0; border-top: 1px solid var(--c-line); margin: var(--sp-7) 0 0; }
+  </style>
+</head>
+<body>
+<div class="wrap policy">
+  <nav class="top"><a href="./">🃏 Pokker</a><a href="#en">English</a></nav>
+
+  <main>
+    <h1>นโยบายความเป็นส่วนตัว</h1>
+    <p class="date">เกม Pokker โดย Appland.TH · มีผลตั้งแต่ 6 ธันวาคม 2026</p>
+
+    <div class="note">
+      <b>สรุปสั้น ๆ</b>
+      <ul>
+        <li>ชื่อผู้เล่น การ์ดที่สร้างเอง และการตั้งค่า เก็บอยู่ในเครื่องของคุณเท่านั้น เราไม่ได้รับ ไม่ได้เก็บ และไม่ได้ขายข้อมูลของคุณ</li>
+        <li>ไม่ต้องสมัครสมาชิก ไม่มีโฆษณา ไม่มีตัวติดตามหรือเก็บสถิติการใช้งาน</li>
+        <li>ลบแอปหรือล้างข้อมูลเว็บเมื่อไร ข้อมูลในเกมก็ถูกลบไปด้วย</li>
+      </ul>
+    </div>
+
+    <h2>1. ข้อมูลในเกม</h2>
+    <ul>
+      <li>ชื่อผู้เล่นที่พิมพ์ใส่ เกมที่เล่นค้าง การ์ดของฉัน ชุดโทษ และการตั้งค่า บันทึกไว้ในพื้นที่ของแอป (หรือของเบราว์เซอร์) บนเครื่องคุณ</li>
+      <li>ไม่มีการส่งข้อมูลเหล่านี้ขึ้นเซิร์ฟเวอร์ของเราหรือของใคร เราจึงมองไม่เห็นข้อมูลเหล่านี้</li>
+    </ul>
+
+    <h2>2. สิ่งที่ออกจากเครื่องได้เฉพาะเมื่อคุณสั่งเอง</h2>
+    <ul>
+      <li><b>ส่งออกการ์ด:</b> เมื่อกดส่งออก เกมสร้างไฟล์หรือรูปการ์ด แล้วคุณเลือกเองว่าจะเก็บหรือส่งไปที่ไหน</li>
+      <li><b>ให้ AI สร้างการ์ด (✨):</b> เกมไม่มี AI ในตัวและไม่ส่งข้อมูลให้ AI ใด ๆ เกมแค่เขียนข้อความให้คุณคัดลอกไปถาม AI ที่คุณเลือกเอง ข้อความนั้นอยู่ภายใต้นโยบายของบริการ AI นั้น</li>
+      <li><b>รับการ์ดจากคอมด้วย QR:</b> การ์ดส่งตรงจากคอมของคุณไปมือถือของคุณ (WebRTC เข้ารหัส) ไม่ผ่านและไม่เก็บไว้ที่เซิร์ฟเวอร์ ส่งได้ครั้งเดียวแล้วช่องปิด ระหว่างเชื่อมต่อ เซิร์ฟเวอร์ PeerJS (0.peerjs.com) และเซิร์ฟเวอร์ STUN ของ Google และ Twilio ช่วยให้สองเครื่องหากันเจอ และเห็นที่อยู่ IP ของเครื่อง แต่ไม่เห็นข้อมูลการ์ด</li>
+      <li><b>บริจาค (เฉพาะเว็บและแอปที่โหลดจากเว็บ):</b> เป็นแค่รูป QR พร้อมเพย์ การโอนเงินเกิดในแอปธนาคารของคุณ เกมไม่รู้ว่าใครโอน</li>
+    </ul>
+
+    <h2>3. การใช้อินเทอร์เน็ต</h2>
+    <p>เกมเล่นได้โดยไม่ต้องใช้อินเทอร์เน็ต ใช้อินเทอร์เน็ตเฉพาะกรณีด้านล่าง โดยไม่ได้ส่งข้อมูลของคุณไปด้วย เซิร์ฟเวอร์ปลายทางเห็นที่อยู่ IP ตามปกติของการเข้าเว็บไซต์</p>
+    <div class="tbl"><table>
+      <tr><th>ใช้ทำอะไร</th><th>ติดต่อที่ไหน</th></tr>
+      <tr><td>เปิดเกมบนเว็บ</td><td>applandth.github.io (โฮสต์โดย GitHub)</td></tr>
+      <tr><td>ตรวจว่ามีเวอร์ชันใหม่ (เฉพาะแอปที่โหลดจากเว็บ ตอนเปิดแอป)</td><td>applandth.github.io</td></tr>
+      <tr><td>รับการ์ดจากคอมด้วย QR</td><td>0.peerjs.com, stun.l.google.com, global.stun.twilio.com</td></tr>
+      <tr><td>อ่านไฟล์ Excel ในหน้า Card Encoder</td><td>cdnjs.cloudflare.com</td></tr>
+    </table></div>
+
+    <h2>4. สิทธิ์ที่แอป Android ขอ</h2>
+    <div class="tbl"><table>
+      <tr><th>สิทธิ์</th><th>ใช้ทำอะไร</th></tr>
+      <tr><td>กล้อง</td><td>สแกน QR เพื่อรับการ์ดจากคอม ขอเมื่อกดปุ่มสแกนเท่านั้น ภาพจากกล้องประมวลผลในเครื่อง ไม่บันทึกและไม่ส่งไปไหน</td></tr>
+      <tr><td>อินเทอร์เน็ต</td><td>ตามข้อ 3</td></tr>
+    </table></div>
+    <p>แอปไม่ขอสิทธิ์ตำแหน่ง ไมโครโฟน รายชื่อติดต่อ หรือรูปภาพในเครื่อง</p>
+
+    <h2>5. เด็ก</h2>
+    <p>Pokker เป็นเกมสำหรับคนทั่วไป ไม่ได้ออกแบบมาสำหรับเด็กโดยเฉพาะ และไม่เก็บข้อมูลของใครเลย รวมถึงเด็ก</p>
+
+    <h2>6. การลบข้อมูล</h2>
+    <p>ลบได้เองทุกเมื่อ: ตั้งค่า › ข้อมูลและรีเซ็ต ในเกม, ล้างข้อมูลแอปในการตั้งค่าของ Android, ล้างข้อมูลเว็บไซต์ในเบราว์เซอร์ หรือถอนการติดตั้ง เราไม่มีสำเนาข้อมูลของคุณที่ต้องลบ</p>
+
+    <h2>7. การเปลี่ยนแปลงนโยบาย</h2>
+    <p>ถ้ามีการเปลี่ยนแปลง เราจะแก้หน้านี้และวันที่ด้านบน ถ้าวันหนึ่งเกมจะต้องส่งข้อมูลของคุณออกจากเครื่อง เราจะบอกในเกมและขอความยินยอมก่อน</p>
+
+    <h2>8. ติดต่อเรา</h2>
+    <p>เพจ Facebook <b>Appland.TH</b></p>
+
+    <hr>
+
+    <section id="en" lang="en">
+      <h1>Privacy Policy</h1>
+      <p class="date">Pokker by Appland.TH · Effective 6 December 2026</p>
+
+      <div class="note">
+        <b>In short</b>
+        <ul>
+          <li>Player names, your own cards and settings stay on your device. We do not receive, store or sell your data.</li>
+          <li>No sign-up, no ads, no trackers or usage analytics.</li>
+          <li>Uninstalling the app or clearing the site's data deletes it.</li>
+        </ul>
+      </div>
+
+      <h2>1. Game data</h2>
+      <ul>
+        <li>Player names you type, a saved game, your cards, penalty sets and settings are saved in the app's (or browser's) storage on your device.</li>
+        <li>They are never sent to our servers or anyone else's, so we cannot see them.</li>
+      </ul>
+
+      <h2>2. What leaves your device, only when you choose</h2>
+      <ul>
+        <li><b>Exporting cards:</b> the game creates a file or card image and you choose where it goes.</li>
+        <li><b>✨ AI cards:</b> the game has no AI inside and sends nothing to any AI. It writes a prompt that you copy to the AI of your choice yourself, under that service's policy.</li>
+        <li><b>Receiving cards by QR:</b> cards go directly from your computer to your phone (encrypted WebRTC), not through or stored on any server, once, then the channel closes. While connecting, the PeerJS server (0.peerjs.com) and Google and Twilio STUN servers help the two devices find each other and see their IP addresses, but not the cards.</li>
+        <li><b>Donation (website and website app only):</b> just a PromptPay QR image. Any transfer happens in your bank app; the game does not know who paid.</li>
+      </ul>
+
+      <h2>3. Internet use</h2>
+      <p>The game works offline. It only goes online in the cases below and sends none of your data with them. As with any website visit, the server sees your IP address.</p>
+      <div class="tbl"><table>
+        <tr><th>What</th><th>Server</th></tr>
+        <tr><td>Opening the web version</td><td>applandth.github.io (hosted by GitHub)</td></tr>
+        <tr><td>New-version check (website app only, when opened)</td><td>applandth.github.io</td></tr>
+        <tr><td>Receiving cards by QR</td><td>0.peerjs.com, stun.l.google.com, global.stun.twilio.com</td></tr>
+        <tr><td>Reading Excel files in the Card Encoder page</td><td>cdnjs.cloudflare.com</td></tr>
+      </table></div>
+
+      <h2>4. Android permissions</h2>
+      <div class="tbl"><table>
+        <tr><th>Permission</th><th>Used for</th></tr>
+        <tr><td>Camera</td><td>Scanning a QR code to receive cards from a computer. Asked only when you tap Scan. Frames are processed on the device, never saved or sent.</td></tr>
+        <tr><td>Internet</td><td>See section 3</td></tr>
+      </table></div>
+      <p>The app does not ask for location, microphone, contacts or your photos.</p>
+
+      <h2>5. Children</h2>
+      <p>Pokker is a general-audience game, not made for children specifically, and collects no one's data, children included.</p>
+
+      <h2>6. Deleting your data</h2>
+      <p>Delete it any time: Settings › Data and reset in the game, clear the app's data in Android settings, clear the site's data in your browser, or uninstall. We hold no copy to delete.</p>
+
+      <h2>7. Changes</h2>
+      <p>If this policy changes we will update this page and the date above. If the game ever needs to send your data off your device, we will tell you in the game and ask for your consent first.</p>
+
+      <h2>8. Contact</h2>
+      <p>Facebook page <b>Appland.TH</b></p>
+    </section>
+  </main>
+
+  <footer>© 2026 Pokker · Appland.TH · <a href="./">หน้าแรก</a></footer>
+</div>
+</body>
+</html>

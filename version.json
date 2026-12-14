@@ -1,8 +1,8 @@
 {
-  "version": "2.10.0",
+  "version": "2.11.0",
   "builtAt": "2026-12-14",
-  "apk": "download/pokker-2.10.0.apk",
-  "apkSha256": "7ef01b389a8ec8415eb7805c85264dc13a3ccf5c986c284d6038d4c14062b82a",
+  "apk": "download/pokker-2.11.0.apk",
+  "apkSha256": "50242d3f7dfc43deb1ce162364aec5bb96ee24b693a39012ca6c8048c4a2a331",
   "apkSizeMB": "6.5",
   "certSha256": "95:EA:42:09:EB:F5:D3:C3:FC:09:C7:1B:93:C9:12:48:8B:95:97:34:A6:C7:7D:F7:22:C4:8C:44:1B:BA:3E:E0"
 }

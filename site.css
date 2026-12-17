@@ -4,7 +4,7 @@ body { margin: 0; font-family: var(--font-body); color: var(--c-text); backgroun
 a { color: color-mix(in srgb, var(--brand-accent) 68%, var(--c-text)); }
 .wrap { max-width: 980px; margin: 0 auto; padding: 0 var(--sp-4); }
 header.hero { display: grid; grid-template-columns: 1.3fr .7fr; gap: var(--sp-6); align-items: center; text-align: center; padding: var(--sp-6) 0; }
-.hero .shot { justify-self: center; width: min(260px, 64vw); }
+.hero .screen { justify-self: center; width: min(260px, 64vw); }
 .hero img.logo { width: 140px; height: 140px; filter: drop-shadow(var(--sh-glow)); }
 .hero h1 { font-family: var(--font-display); font-size: clamp(2.6rem, 10vw, 4rem); margin: var(--sp-2) 0 0; color: var(--c-text); }
 .hero p.lead { font-size: var(--font-size-lg); color: var(--c-text-muted); margin: var(--sp-2) auto var(--sp-5); max-width: 640px; }
@@ -35,12 +35,12 @@ nav.top a { text-decoration: none; font-weight: 700; min-height: 44px; display: 
 ul.note { padding-left: calc(var(--sp-4) + 1.2em); margin: 0; }
 
 /* ภาพหน้าจอ + มีอะไรใหม่ (2026-12-18) */
-.shot { display: block; max-width: 100%; height: auto; border-radius: var(--r-lg); border: 3px solid var(--c-text); background: var(--c-surface2); }
+.screen { display: block; max-width: 100%; height: auto; border-radius: var(--r-lg); border: 3px solid var(--c-text); background: var(--c-surface2); }
 h2.sec { font-family: var(--font-display); margin: var(--sp-6) 0 0; text-align: center; }
 .sub { color: var(--c-text-muted); margin-top: 0; }
 #new { border: 3px solid var(--brand-primary); }
 .news { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-5); }
-.news .shot { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; }
+.news .screen { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; }
 .news h3 { font-family: var(--font-display); font-size: var(--font-size-xl); margin: var(--sp-3) 0 var(--sp-1); }
 .news ul, .feat ul { margin: 0; padding-left: 1.2em; color: var(--c-text-muted); }
 ul.more { list-style: none; margin: var(--sp-5) 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--sp-3); }
@@ -53,6 +53,6 @@ ul.more b { display: block; }
   header.hero { grid-template-columns: 1fr; }
   .news { grid-template-columns: 1fr; }
   .news article { display: grid; grid-template-columns: 120px 1fr; gap: var(--sp-3); align-items: start; }
-  .news .shot { aspect-ratio: 1 / 2; border-width: 2px; border-radius: var(--r-md); }
+  .news .screen { aspect-ratio: 1 / 2; border-width: 2px; border-radius: var(--r-md); }
   .news h3 { margin-top: 0; }
 }

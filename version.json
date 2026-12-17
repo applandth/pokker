@@ -1,8 +1,16 @@
 {
-  "version": "2.11.0",
-  "builtAt": "2026-12-14",
-  "apk": "download/pokker-2.11.0.apk",
-  "apkSha256": "50242d3f7dfc43deb1ce162364aec5bb96ee24b693a39012ca6c8048c4a2a331",
+  "version": "2.11.1",
+  "builtAt": "2026-12-17",
+  "apk": "download/pokker-2.11.1.apk",
+  "apkSha256": "b15356e2f51179da5d326608a5af048603bb05c2bdf014cd73512b6ce514a585",
   "apkSizeMB": "6.5",
-  "certSha256": "95:EA:42:09:EB:F5:D3:C3:FC:09:C7:1B:93:C9:12:48:8B:95:97:34:A6:C7:7D:F7:22:C4:8C:44:1B:BA:3E:E0"
+  "certSha256": "95:EA:42:09:EB:F5:D3:C3:FC:09:C7:1B:93:C9:12:48:8B:95:97:34:A6:C7:7D:F7:22:C4:8C:44:1B:BA:3E:E0",
+  "latest_version_code": 21101,
+  "latest_version_name": "2.11.1",
+  "apk_url": "https://applandth.github.io/pokker/download/pokker-2.11.1.apk",
+  "release_notes": [
+    "อัปเดตในแอปได้เลย ไม่ต้องไปดาวน์โหลดจากเว็บ"
+  ],
+  "force_update": false,
+  "sha256": "b15356e2f51179da5d326608a5af048603bb05c2bdf014cd73512b6ce514a585"
 }

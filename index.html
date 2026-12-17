@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#FFF6EC" />
   <title>Pokker — เกมการ์ดปาร์ตี้สำหรับเพื่อน</title>
-  <meta name="description" content="Pokker เกมการ์ดปาร์ตี้สำหรับเพื่อน 1,600+ การ์ด 32 หมวด โทษ 5 ระดับที่ตั้งเองได้ เล่นบนเว็บหรือโหลดแอป Android ฟรี" />
+  <meta name="description" content="Pokker เกมการ์ดปาร์ตี้สำหรับเพื่อน 1,700+ การ์ด 35 หมวด ธีม 12 แบบ โทษ 5 ระดับที่ตั้งเองได้ เล่นบนเว็บหรือโหลดแอป Android ฟรี" />
   <meta property="og:title" content="Pokker — เกมการ์ดปาร์ตี้สำหรับเพื่อน" />
   <meta property="og:description" content="จั่วการ์ด ลุ้นเป้าหมาย รับโทษ 5 ระดับที่วงตั้งเอง — เล่นบนเว็บหรือ Android" />
   <meta property="og:image" content="https://applandth.github.io/pokker/icon-512.png" />
@@ -16,25 +16,60 @@
 <body>
   <div class="wrap">
     <header class="hero">
-      <img src="icon.svg" alt="โลโก้ Pokker" width="140" height="140" />
-      <h1>Pokker</h1>
-      <p class="lead">เกมการ์ดปาร์ตี้สำหรับเพื่อน — จั่วการ์ด ลุ้นว่าใครโดน แล้วรับโทษตามระดับที่วงตั้งกันเอง</p>
-      <div class="cta">
-        <a class="btn primary" href="play/">▶ เล่นบนเว็บเลย<small>ไม่ต้องติดตั้ง · เล่นออฟไลน์ได้</small></a>
-        <a class="btn" id="apk" href="download/pokker.apk">⬇ ดาวน์โหลด Android<small id="apk-meta">ไฟล์ APK</small></a>
+      <div class="hero-text">
+        <img class="logo" src="icon.svg" alt="โลโก้ Pokker" width="140" height="140" />
+        <h1>Pokker</h1>
+        <p class="lead">เกมการ์ดปาร์ตี้สำหรับเพื่อน ใช้มือถือเครื่องเดียว จั่วการ์ด ลุ้นว่าใครโดน แล้วรับโทษตามระดับที่วงตั้งกันเอง</p>
+        <div class="cta">
+          <a class="btn primary" href="play/">▶ เล่นบนเว็บเลย<small>ไม่ต้องติดตั้ง · เล่นออฟไลน์ได้</small></a>
+          <a class="btn" id="apk" href="download/pokker.apk">⬇ ดาวน์โหลด Android<small id="apk-meta">ไฟล์ APK</small></a>
+        </div>
+        <p><a href="install/">วิธีติดตั้ง APK (แยกตามยี่ห้อมือถือ) →</a></p>
       </div>
-      <p><a href="install/">วิธีติดตั้ง APK (แยกตามยี่ห้อมือถือ) →</a></p>
+      <img class="shot" src="img/play.webp" alt="หน้าเล่นของ Pokker: การ์ดบอกชื่อคนจั่ว คนโดน และโทษ" width="540" height="1169" />
     </header>
 
+    <section class="block" id="new">
+      <h2>🆕 มีอะไรใหม่</h2>
+      <p class="sub">เพิ่มเข้ามาในธันวาคม 2569 · มีครบทั้งบนเว็บและแอป Android</p>
+      <div class="news">
+        <article><img class="shot" src="img/themes.webp" alt="หน้าเลือกธีมในตั้งค่า" width="540" height="1169" loading="lazy" /><div><h3>🎨 ธีม 12 แบบ</h3><ul><li>เปลี่ยนทั้งสี ตัวอักษร ขอบ เงา และรูปทรงการ์ด</li><li>เปิดเกมครั้งแรก เลือกธีมจากภาพตัวอย่างได้เลย</li><li>เปลี่ยนทีหลังที่ ตั้งค่า › หน้าตาและตัวอักษร</li></ul></div></article>
+        <article><img class="shot" src="img/end.webp" alt="หน้าสรุปเกม แสดงใบเด็ดและรางวัลของแต่ละคน" width="540" height="1169" loading="lazy" /><div><h3>🏁 สรุปเกมและรางวัล</h3><ul><li>จบเกมแล้วเห็นว่าใครโดนมากสุด ใครรอด</li><li>รวมการ์ดที่วงกดชอบคืนนั้น</li><li>บันทึกเป็นรูปส่งเข้ากลุ่มได้</li></ul></div></article>
+        <article><img class="shot" src="img/penalties.webp" alt="หน้าเลือกชุดโทษ 5 ชุด" width="540" height="1169" loading="lazy" /><div><h3>🔥 ชุดโทษ 600 ข้อ</h3><ul><li>5 ชุด: ปาร์ตี้ทั่วไป สายฮา สายจริงใจ ออกกำลังกาย ครอบครัว</li><li>ทุกข้อไม่ซ้ำกัน กดดูก่อนเลือกได้</li><li>ให้ AI คิดชุดโทษตามธีมที่อยากได้</li></ul></div></article>
+      </div>
+      <ul class="more">
+        <li><b>👨‍👩‍👧 โหมดครอบครัว</b> ซ่อนการ์ดเรื่องแฟนและการสัมผัสตัว ใช้แค่โทษเบา</li>
+        <li><b>👍 👎 ใต้การ์ด</b> ใบที่ชอบออกบ่อยขึ้น ใบที่ไม่ชอบออกน้อยลง</li>
+        <li><b>🎆 การ์ดเทศกาล</b> ปีใหม่ วาเลนไทน์ สงกรานต์ เข้าเกมเองเมื่อถึงช่วง ไม่ต้องอัปเดตแอป</li>
+        <li><b>🌐 8 ภาษา</b> ไทย อังกฤษ จีน ญี่ปุ่น เกาหลี เวียดนาม อินโดนีเซีย สเปน</li>
+        <li><b>⬇️ อัปเดตในแอป Android</b> มีเวอร์ชันใหม่ แอปถามแล้วติดตั้งให้ ไม่ต้องกลับมาโหลดที่เว็บ</li>
+      </ul>
+    </section>
+
+    <section class="block" id="themes">
+      <h2>หน้าเล่นในธีมต่าง ๆ</h2>
+      <p class="sub">ภาพจากเกมจริง · เลื่อนไปทางขวาเพื่อดูต่อ</p>
+      <div class="strip" tabindex="0" role="group" aria-label="ภาพหน้าเล่นในธีมต่าง ๆ">
+        <figure><img class="shot" src="img/t-neon.webp" alt="หน้าเล่นในธีมไฟปาร์ตี้" width="540" height="1169" loading="lazy" /><figcaption>ไฟปาร์ตี้</figcaption></figure>
+        <figure><img class="shot" src="img/t-sticker.webp" alt="หน้าเล่นในธีมสติกเกอร์" width="540" height="1169" loading="lazy" /><figcaption>สติกเกอร์</figcaption></figure>
+        <figure><img class="shot" src="img/t-glass.webp" alt="หน้าเล่นในธีมกระจกฝ้า" width="540" height="1169" loading="lazy" /><figcaption>กระจกฝ้า</figcaption></figure>
+        <figure><img class="shot" src="img/t-jelly.webp" alt="หน้าเล่นในธีมเยลลี่" width="540" height="1169" loading="lazy" /><figcaption>เยลลี่</figcaption></figure>
+        <figure><img class="shot" src="img/t-starry.webp" alt="หน้าเล่นในธีมเกมกลางคืน" width="540" height="1169" loading="lazy" /><figcaption>เกมกลางคืน</figcaption></figure>
+        <figure><img class="shot" src="img/t-live.webp" alt="หน้าเล่นในธีมถ่ายทอดสด" width="540" height="1169" loading="lazy" /><figcaption>ถ่ายทอดสด</figcaption></figure>
+        <figure><img class="shot" src="img/t-holo.webp" alt="หน้าเล่นในธีมห้องไซไฟ" width="540" height="1169" loading="lazy" /><figcaption>ห้องไซไฟ</figcaption></figure>
+      </div>
+    </section>
+
+    <h2 class="sec" id="features">ในเกมมีอะไรบ้าง</h2>
     <div class="grid">
-      <div class="feat"><div class="em">🃏</div><h3>1,700+ การ์ด 35 หมวด</h3><p>คำถาม · ภารกิจ · มินิเกม · โหวต · เก้าอี้ร้อน · การ์ดพิเศษ และอีกเพียบ เลือกเล่นทุกหมวดหรือเฉพาะที่ชอบ</p></div>
-      <div class="feat"><div class="em">🔥</div><h3>โทษ 5 ระดับ ตั้งเองได้</h3><p>การ์ดบอกแค่ "ระดับ" แล้วเกมสุ่มโทษจากชุดที่เลือก · ชุดสำเร็จรูป 5 ชุด รวม 600 ข้อไม่ซ้ำ · สร้างชุดเองหรือให้ AI ช่วยคิดก็ได้</p></div>
-      <div class="feat"><div class="em">👥</div><h3>ใส่ชื่อเพื่อน</h3><p>เกมบอกว่าตาใคร แปลง "คนนั่งซ้ายมือ" เป็นชื่อจริง สุ่มชื่อแบบลุ้น ๆ และเพิ่ม/ลบคนได้ระหว่างเล่น</p></div>
-      <div class="feat"><div class="em">💣</div><h3>OOPS! กับดัก</h3><p>ปุ่มแดงโผล่แป๊บเดียว กดทันเท่ากับวางกับดักให้คนจั่วถัดไป</p></div>
-      <div class="feat"><div class="em">✏️</div><h3>การ์ดของฉัน</h3><p>เขียนการ์ดเอง หรือให้ AI ช่วยเขียน · เลือกเล่นเฉพาะการ์ดของฉัน การ์ดต้นฉบับ หรือทั้งคู่</p></div>
-      <div class="feat"><div class="em">🔁</div><h3>ครบกองแล้วถามก่อน</h3><p>ทุกใบในกองไม่ซ้ำจนครบ แล้วเลือกได้ว่าจะวนกองเดิม เปลี่ยนโหมด หรือจบเกมแจกรางวัล</p></div>
-      <div class="feat"><div class="em">🌐</div><h3>เล่นได้ 8 ภาษา</h3><p>ไทย อังกฤษ จีน ญี่ปุ่น เกาหลี เวียดนาม อินโดนีเซีย สเปน · เปลี่ยนที่ปุ่ม 🌐 หน้าแรกของเกม</p></div>
-      <div class="feat"><div class="em">📶</div><h3>เล่นออฟไลน์</h3><p>เปิดครั้งแรกแล้วเล่นต่อได้แม้ไม่มีเน็ต ขนาดเล็ก โหลดไว</p></div>
+      <div class="feat"><div class="em">🃏</div><h3>1,700+ การ์ด 35 หมวด</h3><ul><li>คำถาม ภารกิจ มินิเกม โหวต เก้าอี้ร้อน ทำนาย และอีกมาก</li><li>เล่นทุกหมวด หรือเลือกเฉพาะที่ชอบ</li><li>ทุกใบไม่ซ้ำจนครบกอง</li></ul></div>
+      <div class="feat"><div class="em">👥</div><h3>ใส่ชื่อเพื่อน</h3><ul><li>เกมบอกว่าตาใคร และใครโดน</li><li>"คนนั่งซ้ายมือ" เปลี่ยนเป็นชื่อจริง</li><li>เพิ่มหรือลบคนระหว่างเล่นได้</li></ul></div>
+      <div class="feat"><div class="em">🎒</div><h3>การ์ดพลัง</h3><ul><li>เก็บไว้ใช้ทีหลังได้</li><li>โล่ · สะท้อน · ซ้อน +2 · ขอเปลี่ยน</li></ul></div>
+      <div class="feat"><div class="em">🤫</div><h3>ภารกิจลับ</h3><ul><li>เห็นคนเดียว ทำให้สำเร็จโดยไม่ให้ใครรู้</li><li>เฉลยพร้อมกันตอนจบเกม</li></ul></div>
+      <div class="feat"><div class="em">🎡</div><h3>วงล้อและโหมดทีม</h3><ul><li>หมุนวงล้อสุ่มชื่อคน</li><li>แบ่งทีมแข่งกัน ทีมที่โดนโทษน้อยกว่าชนะ</li></ul></div>
+      <div class="feat"><div class="em">💣</div><h3>OOPS! กับดัก</h3><ul><li>ปุ่มแดงโผล่แป๊บเดียว</li><li>กดทันเท่ากับวางกับดักให้คนจั่วถัดไป</li></ul></div>
+      <div class="feat"><div class="em">✏️</div><h3>การ์ดของฉัน</h3><ul><li>เขียนการ์ดเอง หรือให้ AI ช่วยเขียน</li><li>เลือกเล่นเฉพาะการ์ดของฉัน การ์ดต้นฉบับ หรือทั้งคู่</li></ul></div>
+      <div class="feat"><div class="em">📶</div><h3>เล่นออฟไลน์</h3><ul><li>เปิดครั้งแรกแล้วเล่นต่อได้แม้ไม่มีเน็ต</li><li>ไม่ต้องสมัคร ไม่มีโฆษณา</li></ul></div>
     </div>
 
     <section class="block">
@@ -51,10 +86,10 @@
     <section class="block">
       <h2>เล่นอย่างปลอดภัย</h2>
       <ul class="note">
-        <li>ทุกโทษปฏิเสธได้เสมอ แล้วกด 🎲 สุ่มโทษข้ออื่นแทน</li>
+        <li>ทุกโทษปฏิเสธได้เสมอ แล้วกด <b>เปลี่ยนโทษ</b> เพื่อสุ่มข้ออื่นแทน</li>
         <li>เคารพการปฏิเสธของเพื่อน การสัมผัสตัวต้องได้รับความยินยอมทุกครั้ง</li>
         <li>ไม่ทำสิ่งที่อันตรายหรือทำลายของ</li>
-        <li>เล่นกับครอบครัว: เปิด "ซ่อนหมวดเรื่องแฟนและการสัมผัสตัว" ในตั้งค่า</li>
+        <li>เล่นกับครอบครัว: เปิด <b>โหมดครอบครัว</b> ที่ ตั้งค่า › การเล่น</li>
       </ul>
     </section>
 
